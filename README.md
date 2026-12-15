@@ -36,6 +36,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0058-length-of-last-word](https://github.com/Shubham752599/LeetCode-DSA/tree/master/0058-length-of-last-word) |
 | [0168-excel-sheet-column-title](https://github.com/Shubham752599/LeetCode-DSA/tree/master/0168-excel-sheet-column-title) |
 | [0171-excel-sheet-column-number](https://github.com/Shubham752599/LeetCode-DSA/tree/master/0171-excel-sheet-column-number) |
+| [1844-replace-all-digits-with-characters](https://github.com/Shubham752599/LeetCode-DSA/tree/master/1844-replace-all-digits-with-characters) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/Shubham752599/LeetCode-DSA/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/Shubham752599/LeetCode-DSA/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/Shubham752599/LeetCode-DSA/tree/master/3841-palindromic-path-queries-in-a-tree) |
