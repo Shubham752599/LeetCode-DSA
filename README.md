@@ -86,6 +86,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0168-excel-sheet-column-title](https://github.com/Shubham752599/LeetCode-DSA/tree/master/0168-excel-sheet-column-title) |
 | [0171-excel-sheet-column-number](https://github.com/Shubham752599/LeetCode-DSA/tree/master/0171-excel-sheet-column-number) |
 | [0231-power-of-two](https://github.com/Shubham752599/LeetCode-DSA/tree/master/0231-power-of-two) |
+| [0258-add-digits](https://github.com/Shubham752599/LeetCode-DSA/tree/master/0258-add-digits) |
 | [0292-nim-game](https://github.com/Shubham752599/LeetCode-DSA/tree/master/0292-nim-game) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Shubham752599/LeetCode-DSA/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0507-perfect-number](https://github.com/Shubham752599/LeetCode-DSA/tree/master/0507-perfect-number) |
@@ -167,6 +168,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Simulation
 |  |
 | ------- |
+| [0258-add-digits](https://github.com/Shubham752599/LeetCode-DSA/tree/master/0258-add-digits) |
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/Shubham752599/LeetCode-DSA/tree/master/1606-find-servers-that-handled-most-number-of-requests) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/Shubham752599/LeetCode-DSA/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [3360-stone-removal-game](https://github.com/Shubham752599/LeetCode-DSA/tree/master/3360-stone-removal-game) |
@@ -216,4 +218,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0292-nim-game](https://github.com/Shubham752599/LeetCode-DSA/tree/master/0292-nim-game) |
+## Number Theory
+|  |
+| ------- |
+| [0258-add-digits](https://github.com/Shubham752599/LeetCode-DSA/tree/master/0258-add-digits) |
 <!---LeetCode Topics End-->
