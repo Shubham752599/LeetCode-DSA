@@ -88,6 +88,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0231-power-of-two](https://github.com/Shubham752599/LeetCode-DSA/tree/master/0231-power-of-two) |
 | [0258-add-digits](https://github.com/Shubham752599/LeetCode-DSA/tree/master/0258-add-digits) |
 | [0292-nim-game](https://github.com/Shubham752599/LeetCode-DSA/tree/master/0292-nim-game) |
+| [0326-power-of-three](https://github.com/Shubham752599/LeetCode-DSA/tree/master/0326-power-of-three) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Shubham752599/LeetCode-DSA/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0507-perfect-number](https://github.com/Shubham752599/LeetCode-DSA/tree/master/0507-perfect-number) |
 | [0509-fibonacci-number](https://github.com/Shubham752599/LeetCode-DSA/tree/master/0509-fibonacci-number) |
@@ -104,6 +105,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0231-power-of-two](https://github.com/Shubham752599/LeetCode-DSA/tree/master/0231-power-of-two) |
+| [0326-power-of-three](https://github.com/Shubham752599/LeetCode-DSA/tree/master/0326-power-of-three) |
 | [0509-fibonacci-number](https://github.com/Shubham752599/LeetCode-DSA/tree/master/0509-fibonacci-number) |
 ## Memoization
 |  |
