@@ -29,6 +29,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0001-two-sum](https://github.com/Shubham752599/LeetCode-DSA/tree/master/0001-two-sum) |
 | [0013-roman-to-integer](https://github.com/Shubham752599/LeetCode-DSA/tree/master/0013-roman-to-integer) |
+| [0290-word-pattern](https://github.com/Shubham752599/LeetCode-DSA/tree/master/0290-word-pattern) |
 | [2747-count-zero-request-servers](https://github.com/Shubham752599/LeetCode-DSA/tree/master/2747-count-zero-request-servers) |
 ## String
 |  |
@@ -37,6 +38,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0058-length-of-last-word](https://github.com/Shubham752599/LeetCode-DSA/tree/master/0058-length-of-last-word) |
 | [0168-excel-sheet-column-title](https://github.com/Shubham752599/LeetCode-DSA/tree/master/0168-excel-sheet-column-title) |
 | [0171-excel-sheet-column-number](https://github.com/Shubham752599/LeetCode-DSA/tree/master/0171-excel-sheet-column-number) |
+| [0290-word-pattern](https://github.com/Shubham752599/LeetCode-DSA/tree/master/0290-word-pattern) |
 | [1844-replace-all-digits-with-characters](https://github.com/Shubham752599/LeetCode-DSA/tree/master/1844-replace-all-digits-with-characters) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Shubham752599/LeetCode-DSA/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/Shubham752599/LeetCode-DSA/tree/master/2124-check-if-all-as-appears-before-all-bs) |
