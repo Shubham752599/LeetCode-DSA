@@ -55,6 +55,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0136-single-number](https://github.com/Shubham752599/LeetCode-DSA/tree/master/0136-single-number) |
 | [0231-power-of-two](https://github.com/Shubham752599/LeetCode-DSA/tree/master/0231-power-of-two) |
+| [0672-bulb-switcher-ii](https://github.com/Shubham752599/LeetCode-DSA/tree/master/0672-bulb-switcher-ii) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/Shubham752599/LeetCode-DSA/tree/master/3841-palindromic-path-queries-in-a-tree) |
 ## Tree
 |  |
@@ -69,6 +70,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0094-binary-tree-inorder-traversal](https://github.com/Shubham752599/LeetCode-DSA/tree/master/0094-binary-tree-inorder-traversal) |
 | [0110-balanced-binary-tree](https://github.com/Shubham752599/LeetCode-DSA/tree/master/0110-balanced-binary-tree) |
 | [0112-path-sum](https://github.com/Shubham752599/LeetCode-DSA/tree/master/0112-path-sum) |
+| [0672-bulb-switcher-ii](https://github.com/Shubham752599/LeetCode-DSA/tree/master/0672-bulb-switcher-ii) |
 | [1267-count-servers-that-communicate](https://github.com/Shubham752599/LeetCode-DSA/tree/master/1267-count-servers-that-communicate) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/Shubham752599/LeetCode-DSA/tree/master/3841-palindromic-path-queries-in-a-tree) |
 ## Binary Indexed Tree
@@ -96,6 +98,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0492-construct-the-rectangle](https://github.com/Shubham752599/LeetCode-DSA/tree/master/0492-construct-the-rectangle) |
 | [0507-perfect-number](https://github.com/Shubham752599/LeetCode-DSA/tree/master/0507-perfect-number) |
 | [0509-fibonacci-number](https://github.com/Shubham752599/LeetCode-DSA/tree/master/0509-fibonacci-number) |
+| [0672-bulb-switcher-ii](https://github.com/Shubham752599/LeetCode-DSA/tree/master/0672-bulb-switcher-ii) |
 | [3360-stone-removal-game](https://github.com/Shubham752599/LeetCode-DSA/tree/master/3360-stone-removal-game) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/Shubham752599/LeetCode-DSA/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 ## Dynamic Programming
@@ -162,6 +165,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0112-path-sum](https://github.com/Shubham752599/LeetCode-DSA/tree/master/0112-path-sum) |
+| [0672-bulb-switcher-ii](https://github.com/Shubham752599/LeetCode-DSA/tree/master/0672-bulb-switcher-ii) |
 | [1267-count-servers-that-communicate](https://github.com/Shubham752599/LeetCode-DSA/tree/master/1267-count-servers-that-communicate) |
 ## Union-Find
 |  |
