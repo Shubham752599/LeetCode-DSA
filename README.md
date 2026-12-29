@@ -32,6 +32,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0001-two-sum](https://github.com/Shubham752599/LeetCode-DSA/tree/master/0001-two-sum) |
 | [0013-roman-to-integer](https://github.com/Shubham752599/LeetCode-DSA/tree/master/0013-roman-to-integer) |
 | [0290-word-pattern](https://github.com/Shubham752599/LeetCode-DSA/tree/master/0290-word-pattern) |
+| [0409-longest-palindrome](https://github.com/Shubham752599/LeetCode-DSA/tree/master/0409-longest-palindrome) |
 | [2747-count-zero-request-servers](https://github.com/Shubham752599/LeetCode-DSA/tree/master/2747-count-zero-request-servers) |
 | [3842-toggle-light-bulbs](https://github.com/Shubham752599/LeetCode-DSA/tree/master/3842-toggle-light-bulbs) |
 ## String
@@ -42,6 +43,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0168-excel-sheet-column-title](https://github.com/Shubham752599/LeetCode-DSA/tree/master/0168-excel-sheet-column-title) |
 | [0171-excel-sheet-column-number](https://github.com/Shubham752599/LeetCode-DSA/tree/master/0171-excel-sheet-column-number) |
 | [0290-word-pattern](https://github.com/Shubham752599/LeetCode-DSA/tree/master/0290-word-pattern) |
+| [0409-longest-palindrome](https://github.com/Shubham752599/LeetCode-DSA/tree/master/0409-longest-palindrome) |
 | [1844-replace-all-digits-with-characters](https://github.com/Shubham752599/LeetCode-DSA/tree/master/1844-replace-all-digits-with-characters) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Shubham752599/LeetCode-DSA/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/Shubham752599/LeetCode-DSA/tree/master/2124-check-if-all-as-appears-before-all-bs) |
@@ -242,4 +244,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0258-add-digits](https://github.com/Shubham752599/LeetCode-DSA/tree/master/0258-add-digits) |
+## Greedy
+|  |
+| ------- |
+| [0409-longest-palindrome](https://github.com/Shubham752599/LeetCode-DSA/tree/master/0409-longest-palindrome) |
 <!---LeetCode Topics End-->
