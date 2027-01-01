@@ -174,6 +174,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0069-sqrtx](https://github.com/Shubham752599/LeetCode-DSA/tree/master/0069-sqrtx) |
+| [0278-first-bad-version](https://github.com/Shubham752599/LeetCode-DSA/tree/master/0278-first-bad-version) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Shubham752599/LeetCode-DSA/tree/master/1385-find-the-distance-value-between-two-arrays) |
 ## Breadth-First Search
 |  |
@@ -253,4 +254,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0409-longest-palindrome](https://github.com/Shubham752599/LeetCode-DSA/tree/master/0409-longest-palindrome) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/Shubham752599/LeetCode-DSA/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
