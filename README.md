@@ -34,6 +34,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0013-roman-to-integer](https://github.com/Shubham752599/LeetCode-DSA/tree/master/0013-roman-to-integer) |
 | [0290-word-pattern](https://github.com/Shubham752599/LeetCode-DSA/tree/master/0290-word-pattern) |
 | [0409-longest-palindrome](https://github.com/Shubham752599/LeetCode-DSA/tree/master/0409-longest-palindrome) |
+| [1796-second-largest-digit-in-a-string](https://github.com/Shubham752599/LeetCode-DSA/tree/master/1796-second-largest-digit-in-a-string) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/Shubham752599/LeetCode-DSA/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2747-count-zero-request-servers](https://github.com/Shubham752599/LeetCode-DSA/tree/master/2747-count-zero-request-servers) |
 | [3842-toggle-light-bulbs](https://github.com/Shubham752599/LeetCode-DSA/tree/master/3842-toggle-light-bulbs) |
@@ -46,6 +47,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0171-excel-sheet-column-number](https://github.com/Shubham752599/LeetCode-DSA/tree/master/0171-excel-sheet-column-number) |
 | [0290-word-pattern](https://github.com/Shubham752599/LeetCode-DSA/tree/master/0290-word-pattern) |
 | [0409-longest-palindrome](https://github.com/Shubham752599/LeetCode-DSA/tree/master/0409-longest-palindrome) |
+| [1796-second-largest-digit-in-a-string](https://github.com/Shubham752599/LeetCode-DSA/tree/master/1796-second-largest-digit-in-a-string) |
 | [1844-replace-all-digits-with-characters](https://github.com/Shubham752599/LeetCode-DSA/tree/master/1844-replace-all-digits-with-characters) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Shubham752599/LeetCode-DSA/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/Shubham752599/LeetCode-DSA/tree/master/2053-kth-distinct-string-in-an-array) |
